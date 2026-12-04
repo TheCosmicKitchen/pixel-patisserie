@@ -59,3 +59,22 @@ Every item's page also has:
 ## Opening the shop (GitHub Pages)
 
 Settings → Pages → *Deploy from a branch* → `main` / `(root)`. The menu is `index.html`.
+
+## Art on the other sites
+
+The Puzz, The Muze and the Cosmic Kitchen hub don't keep copies of this art. They link to PNGs in [`exports/`](exports), which the **Export art** Action rebuilds on every push that touches `Art/`. So when you save over a sprite here and push, every site that uses it updates within a few minutes. You don't need to do anything else.
+
+[`exports.json`](exports.json) lists what gets exported: each output file, the art it comes from, and which frame. Frames count from 1, like LibreSprite does.
+
+```json
+"the-puzz/puzz-logo.png":   { "from": "Art/The Puzz Logo.ase" },
+"the-puzz/tile-dark.png":   { "from": "Art/Animations/Puzzle Tile Background/Puzzle Tile Background.ase", "frame": 6 },
+"hub/synth.png":            { "from": "Art/Synth sprites/Synth.ase", "frame": 5, "crop": true },
+"hub/synth-anim.png":       { "from": "Art/Synth Animation2/Synth Animation2.ase", "strip": true },
+"the-puzz/yarn-ball-{n}.png": { "from": "Art/Yarn Balls/yarn balls.ase", "each": true }
+```
+
+- `crop` trims the empty border; `strip` puts every frame side by side in one row (for CSS animations); `each` writes one file per frame.
+- **Renaming or moving** an art file? Update its `from` path in `exports.json`, or the Action fails (a red ✗ on the commit) and the sites keep the previous version.
+- A site that wants new art: add a line here, push, then link it from the site at `https://thecosmickitchen.github.io/pixel-patisserie/exports/…`.
+- To run it yourself: `node tools/export.mjs` (Node 18 or newer, nothing to install).
