@@ -9,7 +9,6 @@
   "hub/pearl-earring.png": { "from": "Art/Girl with Pearl Earring.ase" },
   "hub/sushi.png": { "from": "Art/Sushi Roll.ase" },
   "hub/tv.png": { "from": "Art/TV.ase" },
-  "hub/synth.png": { "from": "Art/Synth sprites/Synth.ase", "frame": 5, "crop": true },
   "hub/synth-anim.png": { "from": "Art/Synth Animation2/Synth Animation2.ase", "strip": true },
   "hub/puzzle-build.png": { "from": "Art/Puzzle Sprite Animation/Puzzle Sprite Animation.ase", "strip": true }
 }

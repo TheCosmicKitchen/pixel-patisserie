@@ -64,12 +64,12 @@ Settings → Pages → *Deploy from a branch* → `main` / `(root)`. The menu is
 
 The Puzz, The Muze and the Cosmic Kitchen hub don't keep copies of this art. They link to PNGs in [`exports/`](exports), which the **Export art** Action rebuilds on every push that touches `Art/`. So when you save over a sprite here and push, every site that uses it updates within a few minutes. You don't need to do anything else.
 
-[`exports.json`](exports.json) lists what gets exported: each output file, the art it comes from, and which frame. Frames count from 1, like LibreSprite does.
+[`exports.json`](exports.json) lists what gets exported: each output file, the art it comes from, and which frame. Frames count from 1, like LibreSprite does. Some examples of the options:
 
 ```json
 "the-puzz/puzz-logo.png":   { "from": "Art/The Puzz Logo.ase" },
 "the-puzz/tile-dark.png":   { "from": "Art/Animations/Puzzle Tile Background/Puzzle Tile Background.ase", "frame": 6 },
-"hub/synth.png":            { "from": "Art/Synth sprites/Synth.ase", "frame": 5, "crop": true },
+"hub/synth-still.png":      { "from": "Art/Synth sprites/Synth.ase", "frame": 5, "crop": true },
 "hub/synth-anim.png":       { "from": "Art/Synth Animation2/Synth Animation2.ase", "strip": true },
 "the-puzz/yarn-ball-{n}.png": { "from": "Art/Yarn Balls/yarn balls.ase", "each": true }
 ```
