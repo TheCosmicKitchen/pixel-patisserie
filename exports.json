@@ -1,0 +1,14 @@
+{
+  "_about": "Art the other Cosmic Kitchen sites use. On every push to main, the 'Export art' Action rebuilds exports/ from this list. Frames count from 1, like LibreSprite. Options: frame (one frame), crop (trim to the art), strip (every frame in one row, for CSS animation), each (one file per frame: put {n} in the name, counting from 0).",
+  "the-puzz/puzz-logo.png": { "from": "Art/The Puzz Logo.ase" },
+  "the-puzz/tile-light.png": { "from": "Art/Animations/Puzzle Tile Background/Puzzle Tile Background.ase", "frame": 5 },
+  "the-puzz/tile-dark.png": { "from": "Art/Animations/Puzzle Tile Background/Puzzle Tile Background.ase", "frame": 6 },
+  "the-puzz/yarn-ball-{n}.png": { "from": "Art/Yarn Balls/yarn balls.ase", "each": true },
+  "the-muze/muze-logo.png": { "from": "Art/The Muse Logo.ase" },
+  "hub/oven.png": { "from": "Art/Sprites/oven8.png" },
+  "hub/pearl-earring.png": { "from": "Art/Girl with Pearl Earring.ase" },
+  "hub/sushi.png": { "from": "Art/Sushi Roll.ase" },
+  "hub/tv.png": { "from": "Art/TV.ase" },
+  "hub/synth-anim.png": { "from": "Art/Synth Animation2/Synth Animation2.ase", "strip": true },
+  "hub/puzzle-build.png": { "from": "Art/Puzzle Sprite Animation/Puzzle Sprite Animation.ase", "strip": true }
+}
